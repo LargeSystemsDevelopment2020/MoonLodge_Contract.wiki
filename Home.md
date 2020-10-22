@@ -1,17 +1,17 @@
-#Gruppe E, MoonLodge assigment!
+# Gruppe E, MoonLodge assigment!
 
-###backend: Java
+### backend: Java
 * Jörg Oertel 
 * Rasmus Lyngbe Jacobsen 
 * Magnus Albeck Klitmose 
 * Mathias Baunsgaard Kristensen 
 * Morten Feldt 
 
-###frontend: Java
+### frontend: Java
 * Joseph Dean 
 * Nur-Alhussein Salem Sabet 
 * Jonas Thorhauge Grønbek 
 * Kristoffer Oscar Løck Tølbøll 
 
-###Communication officer
+### Communication officer
 * Jörg Oertel
